@@ -1,10 +1,10 @@
 {
   "app": "SparkleMacro",
   "mandatory": false,
-  "notes": "감시가 작동하면 작업은 하던 단계를 마치고 잠시 멈췄다가 감시가 끝나면 이어서 해서 순서가 꼬이지 않습니다. 창이 조금 더 크게 열리고, 테두리를 끌어 크기를 바꾸는 자리가 화면 배율에서 어긋나던 문제를 고쳤습니다.",
-  "package_url": "https://github.com/sobmh7-cpu/spakle-server/releases/download/v1.0.27/SparkleMacro_v1.0.27.zip",
-  "sha256": "9a6bcb1611f9af44ef67249ba76a55ad119698333287d370dd71658ef7550c1b",
-  "size": 117399105,
-  "version": "1.0.27",
-  "signature": "u2o/osBZR4u9xMOaU+icEWYlIza7oF9imfW/C1QNgsX7I0Th3414XmWNdbdelNiJp19BeD90vwZrpnQSXyXZAw=="
+  "notes": "로그인 서버를 스파클코리아 공용 서버로 옮겼습니다. 업데이트 후 처음 한 번만 구글로 다시 로그인해 주세요(이용권·가입일은 그대로 이어집니다). 하루에 프로그램을 쓴 날짜만 기록합니다(매크로·화면 내용은 보내지 않습니다). 실행 방식 이름이 '🧩 특수 프로그램'으로 바뀌었습니다(하는 일은 그대로입니다).",
+  "package_url": "https://github.com/sobmh7-cpu/spakle-server/releases/download/v1.0.28/SparkleMacro_v1.0.28.zip",
+  "sha256": "c6dd785baea4c2ff0e0b21c6a6ace58055c32716b99c0dbadc549fb9b74d318a",
+  "size": 117397291,
+  "version": "1.0.28",
+  "signature": "RspTOLxWp00NKVF65qRG4ohxN9UqPg7xnH1eCQaJG0sWNnPJ3zuPr+C0JTyIgBpGmvuafPWjf7td56Y3enJxCQ=="
 }
