@@ -1,10 +1,10 @@
 {
   "app": "SparkleMacro",
-  "mandatory": false,
-  "notes": "로그인 서버를 스파클코리아 공용 서버로 옮겼습니다. 업데이트 후 처음 한 번만 구글로 다시 로그인해 주세요(이용권·가입일은 그대로 이어집니다). 하루에 프로그램을 쓴 날짜만 기록합니다(매크로·화면 내용은 보내지 않습니다). 실행 방식 이름이 '🧩 특수 프로그램'으로 바뀌었습니다(하는 일은 그대로입니다).",
-  "package_url": "https://github.com/sobmh7-cpu/spakle-server/releases/download/v1.0.28/SparkleMacro_v1.0.28.zip",
-  "sha256": "c6dd785baea4c2ff0e0b21c6a6ace58055c32716b99c0dbadc549fb9b74d318a",
-  "size": 117397291,
-  "version": "1.0.28",
-  "signature": "RspTOLxWp00NKVF65qRG4ohxN9UqPg7xnH1eCQaJG0sWNnPJ3zuPr+C0JTyIgBpGmvuafPWjf7td56Y3enJxCQ=="
+  "mandatory": true,
+  "notes": "[관리자 권한으로 재시작]을 누르면 '트레이 숨김/종료' 물음창 없이 바로 다시 시작합니다(권한 요청을 취소하면 그대로 계속 씁니다).",
+  "package_url": "https://github.com/sobmh7-cpu/spakle-server/releases/download/v1.0.29/SparkleMacro_v1.0.29.zip",
+  "sha256": "8128d6194078899e64292fbffbb6c570af3baaffef0df730954a82b581be57a2",
+  "size": 117792438,
+  "version": "1.0.29",
+  "signature": "URfBT86MgJWyUJdY57WdwYvcgUUk+p87sLQVLiVMkKbN2dvDIVSmjTq8aNLPZNQsCy+7E68o/wLHanqtUiVCDg=="
 }
